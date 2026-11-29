@@ -6,7 +6,7 @@ public:
         int i = 0;
         for(int j=0; j<n; j++){
             if(nums[j] != 0){
-                swap(nums[i] , nums[j]);
+                if(i != j) swap(nums[i] , nums[j]);
                 i++;
             }
         }
