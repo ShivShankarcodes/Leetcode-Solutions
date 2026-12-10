@@ -8,8 +8,8 @@ public:
         while(j < s.length()){
             if(set.find(s[j]) == set.end()){
                 set.insert(s[j]);
+                maxLength = max(maxLength,j-i+1);
                 j++;
-                maxLength = max(maxLength,j-i);
             }else{
                 set.erase(s[i]);
                 i++;
