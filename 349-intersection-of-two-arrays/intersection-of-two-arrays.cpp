@@ -10,8 +10,8 @@ public:
             set2.insert(ele);
         }
         vector<int> ans;
-        for(int ele : set1){
-            if(set2.find(ele) != set1.end()) 
+        for(int ele : set2){
+            if(set1.find(ele) != set2.end()) 
                 ans.push_back(ele);
         }
         return ans;
