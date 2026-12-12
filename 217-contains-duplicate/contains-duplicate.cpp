@@ -3,8 +3,9 @@ public:
     bool containsDuplicate(vector<int>& nums) {
         unordered_set<int> set;
         for(int ele : nums){
+            if(set.find(ele) != set.end()) return true;
             set.insert(ele);
         }
-        return (set.size() != nums.size());
+        return false;
     }
 };
