@@ -6,11 +6,8 @@ public:
             map[ch]++;
         }
         for(char ch : ransomNote){
-            if(map.find(ch) == map.end()) return false;
-            else{
-                map[ch]--;
-                if(map[ch] == 0) map.erase(ch);
-            }
+            if(map.find(ch) == map.end() or map[ch] == 0) return false;
+            else map[ch]--;
         }
         return true;
     }
