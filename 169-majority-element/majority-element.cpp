@@ -1,9 +1,19 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        sort(nums.begin(),nums.end());
         int n = nums.size();
-        int ele = nums[n/2];
-        return ele;
+        int ans = 0 , freq = 0;
+        for
+        (int i=0;i<n;i++){
+            if(freq == 0){
+                ans = nums[i];
+                freq++;
+            }else if(ans == nums[i]){
+                freq++;
+            }else{
+                freq--;
+            }
+        }
+        return ans;
     }
 };
