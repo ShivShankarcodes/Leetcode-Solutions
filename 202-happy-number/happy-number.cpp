@@ -39,13 +39,7 @@ public:
     //         if(set.find(n) != set.end()) 
     //             return false;
     //         set.insert(n);    
-    //         int sqr = 0;
-    //         while(n>0){
-    //             int r = n%10;
-    //             sqr += r*r;
-    //             n /= 10;
-    //         }
-    //         n = sqr;
+    //         n = sumOfSquares(n);
     //     }
     //     return true;
     // }
