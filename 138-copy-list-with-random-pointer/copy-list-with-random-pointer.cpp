@@ -1,5 +1,6 @@
 class Solution {
 public:
+        // Method-2 [TC=(n), AS = O(1)]
     Node* copyRandomList(Node* head){
         // Interleaving
         Node* t1 = head;
@@ -38,7 +39,7 @@ public:
         return copy;
     }
 
-        // Method-1 (Hashmap) TC = O(n) AS = O(n)
+        // Method-1 (Hashmap) [TC = O(n), AS = O(n)]
     /* Node* copyRandomList(Node* head) {
         // create a deep copy without random
         Node* t1 = head;
