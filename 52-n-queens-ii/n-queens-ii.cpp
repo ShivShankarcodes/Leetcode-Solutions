@@ -46,7 +46,7 @@ public:
     }
 
     int totalNQueens(int n) {
-        vector<string> board(n,string(n,'.'));
+        vector<string> board(n);
         count = 0;
         queens(0,board);
         return count;
