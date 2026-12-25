@@ -3,13 +3,19 @@ public:
     bool ans;
     void knightTour(int ele,int row,int col,vector<vector<int>>& grid){
         int n = grid.size();
+        
         if(row < 0 || col < 0 || row >= n || col >= n) return;
+
+        if(ans) return;
+
         if(ele == n*n){
             ans = true;
             return;
         }
+
         if(ele != grid[row][col]) return;
 
+        
         knightTour(ele+1,row-2,col+1,grid); // upright
         knightTour(ele+1,row-2,col-1,grid); // upleft
         knightTour(ele+1,row+2,col+1,grid); // downright
